@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title></title>
+<script>
+window.addEventListener('error', function (e) {
+  if (e && e.target && e.target.tagName && (e.target.tagName === 'SCRIPT' || e.target.tagName === 'LINK')) {
+    e.preventDefault();
+  }
+}, true);
+</script>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="futures.css" onerror="this.remove()">
+<link rel="stylesheet" href="behind.css" onerror="this.remove()">
+</head>
+<body>
+<div id="topbar">
+  <div class="topbar-line"></div>
+  <div id="topnav" class="topnav"></div>
+</div>
+<div id="scroll-space"></div>
+<div id="stage">
+  <section id="section1" class="section">
+    <canvas id="light-canvas" width="1920" height="1080"></canvas>
+    <div id="menu-root"></div>
+  </section>
+  <section id="section2" class="section">
+    <div id="futures-root"></div>
+  </section>
+  <section id="section3" class="section">
+    <div id="behind-root"></div>
+  </section>
+</div>
+<script src="content.js"></script>
+<script src="shapes.js" onerror="this.remove()"></script>
+<script src="own.js" onerror="this.remove()"></script>
+<script src="menu.js"></script>
+<script src="light.js" onerror="this.remove()"></script>
+<script src="futures.js" onerror="this.remove()"></script>
+<script src="behind.js" onerror="this.remove()"></script>
+<script src="app.js"></script>
+</body>
+</html>

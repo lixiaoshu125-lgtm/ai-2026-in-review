@@ -1,0 +1,100 @@
+.b-title {
+  position: absolute;
+  left: 207px;
+  top: 170px;
+  font-family: Bahnschrift, "Arial Narrow", sans-serif;
+  font-stretch: 75%;
+  font-weight: 500;
+  font-size: 88px;
+  line-height: 1;
+  color: #e8e8e8;
+  pointer-events: none;
+}
+
+.b-group {
+  position: absolute;
+  top: 262px;
+  height: 818px;
+  pointer-events: none;
+}
+
+.b-left {
+  left: 207px;
+  width: 693px;
+}
+
+.b-right {
+  left: 1040px;
+  width: 720px;
+}
+
+.b-divider {
+  position: absolute;
+  left: 970px;
+  top: 320px;
+  width: 1px;
+  height: 620px;
+  background: rgba(207, 227, 255, 0.12);
+  pointer-events: none;
+}
+
+.b-head {
+  font-size: 30px;
+  line-height: 38px;
+  color: #f1f1f1;
+}
+
+.b-note {
+  margin-top: 6px;
+  font-size: 26px;
+  line-height: 34px;
+  color: #989da2;
+}
+
+.b-row {
+  margin-top: 24px;
+}
+
+.b-over {
+  font-size: 24px;
+  line-height: 28px;
+  color: #7f858a;
+  max-height: 56px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.b-value {
+  margin-top: 4px;
+  font-family: Bahnschrift, "Arial Narrow", sans-serif;
+  font-stretch: 75%;
+  font-weight: 500;
+  font-size: 60px;
+  line-height: 66px;
+  color: #f7f7f7;
+}
+
+.b-label {
+  margin-top: 2px;
+  font-size: 24px;
+  line-height: 30px;
+  color: #989da2;
+}
+
+.b-dust {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  pointer-events: none;
+}
+
+.b-speck {
+  position: absolute;
+  border-radius: 50%;
+  background: #90c8ad;
+  filter: blur(1px);
+}

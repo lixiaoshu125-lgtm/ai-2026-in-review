@@ -1,0 +1,209 @@
+#futures-root {
+  pointer-events: none;
+}
+
+.f-title,
+.f-run-name,
+.f-word-title {
+  font-family: Bahnschrift, "Arial Narrow", sans-serif;
+  font-stretch: 75%;
+  font-weight: 500;
+}
+
+.f-title {
+  position: absolute;
+  left: 207px;
+  top: 170px;
+  font-size: 88px;
+  line-height: 1;
+  color: #e8e8e8;
+}
+
+.f-note {
+  position: absolute;
+  left: 207px;
+  top: 274px;
+  width: 980px;
+  font-size: 26px;
+  line-height: 30px;
+  color: #9ca0a5;
+}
+
+.f-map {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  pointer-events: none;
+}
+
+.f-map [data-node] {
+  pointer-events: auto;
+}
+
+.f-hit {
+  fill: transparent;
+  pointer-events: all;
+}
+
+.f-blue-edge {
+  stroke: #3d6fa8;
+  stroke-linecap: round;
+  stroke-opacity: 0.88;
+}
+
+.f-red-edge {
+  stroke: #e07a6c;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 7px rgba(224, 122, 108, 0.55));
+}
+
+.f-node-core {
+  fill: #050608;
+  stroke: #cfe3ff;
+  stroke-width: 1.6;
+}
+
+.f-node-glow {
+  fill: #5b8fd6;
+  opacity: 0.22;
+  filter: blur(13px);
+}
+
+.f-turn-ring {
+  fill: none;
+  stroke: #cfe3ff;
+  stroke-width: 1;
+  opacity: 0.35;
+}
+
+.f-light {
+  fill: #ffffff;
+  filter: drop-shadow(0 0 12px rgba(224, 254, 246, 0.85));
+}
+
+.f-label-layer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  pointer-events: none;
+}
+
+.f-label {
+  position: absolute;
+  padding: 0;
+  background: none;
+  color: #b8bec4;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 24px;
+  line-height: 28px;
+  white-space: pre-line;
+  text-align: center;
+}
+
+.f-same {
+  position: absolute;
+  left: 207px;
+  top: 930px;
+  font-size: 26px;
+  color: #b1b5ba;
+}
+
+.f-split {
+  position: absolute;
+  left: 207px;
+  top: 975px;
+  font-size: 26px;
+  color: #f0f0f0;
+}
+
+.f-runs {
+  position: absolute;
+  left: 1370px;
+  top: 340px;
+  width: 420px;
+  height: 670px;
+  pointer-events: none;
+}
+
+.f-run-item {
+  position: absolute;
+  left: 0;
+  width: 420px;
+  pointer-events: auto;
+}
+
+.f-run-name {
+  font-size: 52px;
+  line-height: 62px;
+  color: #8f9498;
+  white-space: normal;
+}
+
+.f-run-text {
+  margin-top: 6px;
+  font-size: 28px;
+  line-height: 35px;
+  color: #a8adb2;
+  max-height: 210px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+}
+
+.f-words {
+  position: absolute;
+  left: 1370px;
+  top: 340px;
+  width: 420px;
+  height: 670px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.f-word-title {
+  font-size: 28px;
+  line-height: 34px;
+  color: #f2f2f2;
+  margin-bottom: 18px;
+}
+
+.f-word-run {
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #7c8288;
+  margin-top: 18px;
+}
+
+.f-word-quote {
+  font-size: 24px;
+  line-height: 31px;
+  color: #b8bdc2;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.f-words-tight .f-word-title {
+  font-size: 24px;
+  line-height: 29px;
+  margin-bottom: 12px;
+}
+
+.f-words-tight .f-word-run {
+  font-size: 20px;
+  line-height: 24px;
+  margin-top: 12px;
+}
+
+.f-words-tight .f-word-quote {
+  font-size: 22px;
+  line-height: 28px;
+}
